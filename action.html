@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Take Action | Warming Planet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<a class="logo" href="index.html">Warming Planet</a>
+<button class="menu-btn" aria-label="Toggle menu">☰</button>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="causes.html">Causes</a></li>
+<li><a href="effects.html">Effects</a></li>
+<li><a href="action.html" class="active">Take Action</a></li>
+<li><a href="quiz.html">Quiz</a></li>
+</ul>
+</nav>
+</header>
+<div class="page-title"><div class="wrap"><h1>What can we do?</h1><p>Governments and companies must lead, but personal choices add up too.</p></div></div>
+<main>
+<section>
+<h2>Everyday solutions</h2>
+<div class="grid">
+<div class="card green"><h3>Save energy</h3><p>Switch to LED bulbs, turn off unused devices and use solar power where possible.</p></div>
+<div class="card green"><h3>Travel smarter</h3><p>Walk, cycle, share rides or use public transport and metro.</p></div>
+<div class="card green"><h3>Eat and waste less</h3><p>More plant-based meals, less food waste, and reuse or recycle.</p></div>
+<div class="card green"><h3>Plant trees</h3><p>Trees absorb CO₂ and cool our cities. Join a local plantation drive.</p></div>
+</div>
+</section>
+<section>
+<h2>Carbon footprint calculator</h2>
+<p>A rough yearly estimate. Enter your usual habits:</p>
+<form id="calc">
+<label for="km">Kilometres driven or ridden per week (car/bike)</label>
+<input type="number" id="km" min="0" value="50">
+<label for="kwh">Electricity units (kWh) used per month</label>
+<input type="number" id="kwh" min="0" value="150">
+<label for="meat">Meat meals per week</label>
+<input type="number" id="meat" min="0" value="4">
+<label for="flights">Flights per year</label>
+<input type="number" id="flights" min="0" value="1">
+<p><button class="btn" type="submit">Calculate</button></p>
+</form>
+<p id="result" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+<p>Climate Change Awareness Project. Figures are approximate (sources: IPCC, NASA, NOAA).</p>
+<script src="script.js"></script>
+</footer>
+</body>
+</html>

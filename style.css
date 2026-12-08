@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap');
+:root{--deep:#0b2a35;--glacier:#f3f7f6;--ember:#e4572e;--kelp:#2f7d5b;--ice:#cfe6ea;--ink:#1b2b30}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--glacier);color:var(--ink);line-height:1.7}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;color:var(--deep)}
+h1{font-size:clamp(2.4rem,6vw,4.5rem);font-weight:800}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin-bottom:.6rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+
+header{background:var(--deep);position:sticky;top:0;z-index:10}
+nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem}
+.logo{font-family:'Fraunces',serif;font-weight:800;color:#fff;text-decoration:none;font-size:1.2rem}
+nav ul{display:flex;gap:1.5rem;list-style:none}
+nav ul a{color:var(--ice);text-decoration:none;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent}
+nav ul a:hover,nav ul a.active{color:#fff;border-color:var(--ember)}
+.menu-btn{display:none;background:none;border:1px solid var(--ice);color:#fff;padding:.3rem .7rem;border-radius:6px;font-size:1.1rem;cursor:pointer}
+
+.hero{background:var(--deep);color:#fff;padding:5rem 1.5rem 0}
+.hero h1{color:#fff;max-width:14ch}
+.hero p{max-width:52ch;margin:1.2rem 0 2rem;color:var(--ice);font-size:1.15rem}
+.hero .wrap{max-width:1100px;margin:auto}
+.stripes{height:150px;margin-top:3rem;background:linear-gradient(90deg,#08306b 0 8%,#2171b5 8% 20%,#6baed6 20% 32%,#c6dbef 32% 44%,#fcbba1 44% 58%,#fb6a4a 58% 72%,#cb181d 72% 88%,#67000d 88% 100%)}
+.page-title{background:var(--deep);padding:3.5rem 1.5rem 2.5rem;border-bottom:8px solid var(--ember)}
+.page-title .wrap{max-width:1100px;margin:auto}
+.page-title h1{color:#fff;font-size:clamp(2rem,5vw,3.2rem)}
+.page-title p{color:var(--ice);max-width:60ch;margin-top:.6rem}
+
+main{max-width:1100px;margin:auto;padding:3rem 1.5rem}
+section{margin-bottom:3.5rem}
+.btn{display:inline-block;background:var(--ember);color:#fff;border:0;padding:.8rem 1.6rem;border-radius:999px;font:700 1rem 'DM Sans',sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.stat{border-left:6px solid var(--ember);padding:.4rem 1rem}
+.stat b{font:800 2.8rem 'Fraunces',serif;color:var(--deep);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{background:#fff;border-radius:16px;padding:1.5rem;box-shadow:0 6px 20px rgba(11,42,53,.08)}
+.card h3{margin-bottom:.4rem}
+.card.green{border-top:6px solid var(--kelp)}
+.card.red{border-top:6px solid var(--ember)}
+details{background:#fff;border-radius:12px;padding:1rem 1.3rem;margin-bottom:.8rem;box-shadow:0 4px 14px rgba(11,42,53,.07)}
+summary{font-weight:700;cursor:pointer;font-size:1.1rem}
+details p{margin-top:.6rem}
+.panel{background:var(--deep);color:#fff;border-radius:20px;padding:2rem}
+.panel h2{color:#fff}
+.panel output{display:block;font:800 3rem 'Fraunces',serif;color:#fcbba1}
+.panel p{color:var(--ice)}
+input[type=range]{width:100%;accent-color:var(--ember);margin:1rem 0}
+form label{display:block;font-weight:500;margin-top:1rem}
+form input[type=number]{width:100%;max-width:280px;padding:.6rem;border:2px solid var(--ice);border-radius:8px;font-size:1rem}
+fieldset{border:0;background:#fff;border-radius:12px;padding:1.2rem;margin-bottom:1rem}
+legend{font-weight:700;padding:0 .4rem}
+fieldset label{display:block;margin:.3rem 0;margin-top:.3rem;font-weight:400}
+#result,#score{margin-top:1.2rem;font-size:1.2rem;font-weight:700;color:var(--kelp)}
+.right{color:var(--kelp);font-weight:700}.wrong{color:var(--ember);font-weight:700}
+footer{background:var(--deep);color:var(--ice);text-align:center;padding:2rem 1rem;font-size:.9rem}
+
+@media(max-width:700px){
+.menu-btn{display:block}
+nav{flex-wrap:wrap}
+nav ul{display:none;flex-direction:column;gap:.5rem;width:100%;padding-top:.8rem}
+nav ul.open{display:flex}
+.stripes{height:100px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

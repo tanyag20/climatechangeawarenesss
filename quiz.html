@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz | Warming Planet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<a class="logo" href="index.html">Warming Planet</a>
+<button class="menu-btn" aria-label="Toggle menu">☰</button>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="causes.html">Causes</a></li>
+<li><a href="effects.html">Effects</a></li>
+<li><a href="action.html">Take Action</a></li>
+<li><a href="quiz.html" class="active">Quiz</a></li>
+</ul>
+</nav>
+</header>
+<div class="page-title"><div class="wrap"><h1>Test your knowledge</h1><p>Four quick questions. Pick your answers and press Check.</p></div></div>
+<main>
+<form id="quiz">
+<fieldset data-answer="b" data-note="CO₂ from burning fossil fuels is the largest source.">
+<legend>1. Which gas is the biggest contributor to human-made warming?</legend>
+<label><input type="radio" name="q1" value="a"> Oxygen</label>
+<label><input type="radio" name="q1" value="b"> Carbon dioxide</label>
+<label><input type="radio" name="q1" value="c"> Nitrogen</label>
+<p class="fb"></p>
+</fieldset>
+<fieldset data-answer="c" data-note="The Paris Agreement (2015) aims to limit warming to 1.5°C.">
+<legend>2. What is the warming limit aimed for in the Paris Agreement?</legend>
+<label><input type="radio" name="q2" value="a"> 5°C</label>
+<label><input type="radio" name="q2" value="b"> 3°C</label>
+<label><input type="radio" name="q2" value="c"> 1.5°C</label>
+<p class="fb"></p>
+</fieldset>
+<fieldset data-answer="a" data-note="Trees take in CO₂, so cutting them down hurts twice.">
+<legend>3. Why does deforestation worsen climate change?</legend>
+<label><input type="radio" name="q3" value="a"> It releases CO₂ and removes trees that absorb it</label>
+<label><input type="radio" name="q3" value="b"> It makes the Sun hotter</label>
+<label><input type="radio" name="q3" value="c"> It adds oxygen to the sea</label>
+<p class="fb"></p>
+</fieldset>
+<fieldset data-answer="b" data-note="Solar is a renewable source that produces no CO₂ while generating power.">
+<legend>4. Which is a renewable energy source?</legend>
+<label><input type="radio" name="q4" value="a"> Coal</label>
+<label><input type="radio" name="q4" value="b"> Solar</label>
+<label><input type="radio" name="q4" value="c"> Natural gas</label>
+<p class="fb"></p>
+</fieldset>
+<button class="btn" type="submit">Check answers</button>
+<p id="score" aria-live="polite"></p>
+</form>
+</main>
+<footer>
+<p>Climate Change Awareness Project. Figures are approximate (sources: IPCC, NASA, NOAA).</p>
+<script src="script.js"></script>
+</footer>
+</body>
+</html>

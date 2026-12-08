@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effects | Warming Planet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<a class="logo" href="index.html">Warming Planet</a>
+<button class="menu-btn" aria-label="Toggle menu">☰</button>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="causes.html">Causes</a></li>
+<li><a href="effects.html" class="active">Effects</a></li>
+<li><a href="action.html">Take Action</a></li>
+<li><a href="quiz.html">Quiz</a></li>
+</ul>
+</nav>
+</header>
+<div class="page-title"><div class="wrap"><h1>What are the effects?</h1><p>Every extra fraction of a degree makes the impacts worse.</p></div></div>
+<main>
+<section>
+<div class="panel">
+<h2>Slide to see how much it matters</h2>
+<label for="temp">Global warming above pre-industrial levels</label>
+<input type="range" id="temp" min="1" max="3" step="0.5" value="1.5">
+<output id="tempOut">+1.5°C</output>
+<p id="tempText"></p>
+</div>
+</section>
+<section>
+<h2>Impacts we already see</h2>
+<div class="grid">
+<div class="card red"><h3>Extreme weather</h3><p>Stronger heatwaves, heavier rain, floods and longer droughts.</p></div>
+<div class="card red"><h3>Melting ice, rising seas</h3><p>Glaciers and ice sheets are shrinking, putting coastal cities and islands at risk.</p></div>
+<div class="card red"><h3>Food and water</h3><p>Changing rainfall and heat reduce crop yields and strain water supplies.</p></div>
+<div class="card red"><h3>Nature and health</h3><p>Coral reefs bleach, species lose habitat, and heat-related illness rises.</p></div>
+</div>
+</section>
+</main>
+<footer>
+<p>Climate Change Awareness Project. Figures are approximate (sources: IPCC, NASA, NOAA).</p>
+<script src="script.js"></script>
+</footer>
+</body>
+</html>
